@@ -4,7 +4,7 @@
 
 ### A few screen shots:
 ### - Nobody has audio/video capability, cannot video chat:
-**  3 peoples chat; gilles view:**
+**3 peoples chat; gilles view:**
 ![3 peoples chat; gilles view](https://github.com/gilav/websocket-chat/blob/master/doc/chat_3_users_no_av.png)
 
 **3 peoples chat; toto view:**
